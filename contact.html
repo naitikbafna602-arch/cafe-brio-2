@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cafe Brio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar (same on every page) -->
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="logo-text">Cafe Brio</a>
+            <button type="button" id="menu-button">&#9776; Pages</button>
+            <nav id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Contact us</h1>
+                <p>Call, message or send an inquiry.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <!-- Contact details -->
+                <article class="card">
+                    <h2 class="card-heading">Cafe Brio</h2>
+                    <p>Address: Shop UB1, Runwal Tower, Laikar Lane, Ichalkaranji, Maharashtra 416115</p>
+                    <p>Phone: <a href="tel:09503830479">09503830479</a></p>
+                    <p>Hours: Monday to Sunday, 11:00 AM to 9:30 PM</p>
+                    <p><a href="https://www.instagram.com/cafebrio007/">Instagram @cafebrio007</a></p>
+                    <div class="contact-buttons">
+                        <a href="tel:09503830479" class="button">Call us</a>
+                        <a href="https://wa.me/919503830479" class="button button-outline-dark">WhatsApp us</a>
+                        <a href="https://www.google.com/search?kgmid=%2Fg%2F11gh2y3fd_" class="button button-outline-dark">Find us on Google</a>
+                    </div>
+                </article>
+
+                <!-- Inquiry form. It sends to a Google Form (see README.txt for setup).
+                     [TO REPLACE] the form ID in action and the entry numbers in name -->
+                <article class="card">
+                    <h2 class="card-heading">Send an inquiry</h2>
+                    <form action="https://docs.google.com/forms/d/e/[TO REPLACE]/formResponse" id="contact-form">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="entry.[TO REPLACE]" required minlength="2" maxlength="50">
+
+                        <label for="email">Your email</label>
+                        <input type="email" id="email" name="entry.[TO REPLACE]" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="entry.[TO REPLACE]" required minlength="3" maxlength="60">
+
+                        <label for="message">Your message</label>
+                        <input type="text" id="message" name="entry.[TO REPLACE]" required minlength="5" maxlength="200">
+
+                        <button type="submit" class="button">Send inquiry</button>
+                    </form>
+                    <p id="form-message"></p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h2>Cafe Brio</h2>
+                <p>Shop UB1, Runwal Tower, Laikar Lane, Ichalkaranji, Maharashtra 416115</p>
+            </div>
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Sunday</p>
+                <p>11:00 AM to 9:30 PM</p>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <p>Phone: <a href="tel:09503830479">09503830479</a></p>
+                <p><a href="https://www.instagram.com/cafebrio007/">Instagram @cafebrio007</a></p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Cafe Brio. Website made as a college project.</p>
+    </footer>
+
+    <!-- Sticky call button -->
+    <a href="tel:09503830479" class="floating-call">Call us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>

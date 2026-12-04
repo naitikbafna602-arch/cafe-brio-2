@@ -1,0 +1,409 @@
+/* Cafe Brio - style.css
+
+   COLOUR PALETTE
+   Dark green (main colour): #1F4D3A
+   Light green (hover):      #2E6B50
+   Gold (accent colour):     #C9A227
+   Light gold (hover):       #E0B93A
+   Cream (background):       #FAF6EC
+   Soft cream (alt section): #F1E9D2
+   Dark text:                #2B2B2B
+   White (cards):            #FFFFFF
+*/
+
+/* ---------- Basic setup (mobile first) ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2B2B2B;
+    background-color: #FAF6EC;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    color: #1F4D3A;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: #1F4D3A;
+}
+
+/* Keeps the content in the middle with a maximum width */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 48px 0;
+}
+
+.section-light {
+    background-color: #F1E9D2;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    max-width: 28em;
+    margin: 0 auto 32px auto;
+    text-align: center;
+}
+
+.center-box {
+    text-align: center;
+    margin-top: 32px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    background-color: #1F4D3A;
+    position: sticky;
+    top: 0;
+}
+
+.navbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 20px;
+}
+
+.logo-text {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #FAF6EC;
+    text-decoration: none;
+}
+
+/* Mobile menu button */
+#menu-button {
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1A1A1A;
+    background-color: #C9A227;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* On mobile the links are hidden until the button is clicked */
+#nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 12px;
+}
+
+#nav-links.open {
+    display: flex;
+}
+
+#nav-links a {
+    padding: 14px 12px;
+    color: #FAF6EC;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+#nav-links a:hover {
+    background-color: #2E6B50;
+}
+
+/* Current page link */
+#nav-links a.active {
+    background-color: #C9A227;
+    color: #1A1A1A;
+}
+
+/* ---------- Hero and page title ---------- */
+.hero {
+    padding: 64px 0;
+    text-align: center;
+    background-color: #1F4D3A;
+}
+
+.hero h1 {
+    color: #FAF6EC;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    max-width: 28em;
+    margin: 0 auto 24px auto;
+    font-size: 18px;
+    color: #FAF6EC;
+}
+
+.light-text {
+    color: #FAF6EC;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-title {
+    padding: 40px 0;
+    text-align: center;
+    background-color: #1F4D3A;
+}
+
+.page-title h1 {
+    color: #FAF6EC;
+    margin-bottom: 8px;
+}
+
+.page-title p {
+    margin: 0;
+    color: #FAF6EC;
+}
+
+/* ---------- Buttons (call to action) ---------- */
+.button {
+    display: inline-block;
+    padding: 16px 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #1A1A1A;
+    background-color: #C9A227;
+    border: 2px solid #C9A227;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #E0B93A;
+}
+
+/* Used together with .button on dark backgrounds */
+.button-outline {
+    background-color: #1F4D3A;
+    color: #FAF6EC;
+}
+
+.button-outline:hover {
+    background-color: #2E6B50;
+}
+
+/* Used together with .button on white cards */
+.button-outline-dark {
+    background-color: #FFFFFF;
+    color: #1F4D3A;
+    border-color: #1F4D3A;
+}
+
+.button-outline-dark:hover {
+    background-color: #F1E9D2;
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.card {
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #CFC8B4;
+    transition: background-color 0.3s;
+}
+
+.card:hover {
+    background-color: #FFFBEF;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card-heading {
+    margin-bottom: 16px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1F4D3A;
+}
+
+/* ---------- Our story ---------- */
+.story {
+    max-width: 28em;
+    margin: 0 auto;
+}
+
+/* ---------- Contact page ---------- */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    border: 2px solid #B9B29B;
+    border-radius: 6px;
+}
+
+#form-message {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #1F4D3A;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 32px 0 90px 0;
+    color: #FAF6EC;
+    background-color: #1F4D3A;
+}
+
+.footer h2 {
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #C9A227;
+}
+
+.footer a {
+    color: #C9A227;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.copyright {
+    margin: 24px 0 0 0;
+    text-align: center;
+}
+
+/* ---------- Sticky call button ---------- */
+.floating-call {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    padding: 14px 24px;
+    font-weight: bold;
+    color: #1A1A1A;
+    background-color: #C9A227;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px #7A7A7A;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.floating-call:hover {
+    background-color: #E0B93A;
+}
+
+/* ---------- Tablet: 768px and wider ---------- */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #nav-links {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        margin-top: 0;
+        gap: 8px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ---------- Desktop: 1200px and wider ---------- */
+@media (min-width: 1200px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* The two-column cards on the home page stay at two columns */
+    .card-grid.two-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
